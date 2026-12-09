@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b1017;
+  --color-ink-2: #101722;
+  --color-ink-3: #16202e;
+  --color-line: #233044;
+  --color-ivory: #f3efe4;
+  --color-ivory-dim: #c9c4b4;
+  --color-mist: #8e9aab;
+  --color-sage: #9db49a;
+  --color-slate: #7e93b8;
+  --color-lime: #cdeb63;
+  --color-violet: #b3a3d6;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: "Fraunces", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-ivory);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-ink);
+}
+
+/* dotted grid backdrop */
+.dotgrid {
+  background-image: radial-gradient(circle, rgba(126, 147, 184, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.editorial {
+  font-family: var(--font-editorial);
+  font-style: italic;
+}
+
+/* thin scrollbar for horizontal scrollers */
+.scroller::-webkit-scrollbar {
+  height: 6px;
+}
+.scroller::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
