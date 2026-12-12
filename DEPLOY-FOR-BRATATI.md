@@ -31,11 +31,11 @@ To update the site later: rebuild (see "Updating content" below) and drag the ne
    git init -b gh-pages
    git add -A
    git commit -m "Deploy"
-   git push -f https://github.com/YOUR-USERNAME/bratati-portfolio.git gh-pages
+   git push -f https://github.com/bratatimukherjee/bratatimukherjee.github.io.git gh-pages
    ```
 
 4. In the repo on github.com: **Settings → Pages → Source: deploy from branch → `gh-pages` / root → Save.**
-5. Your site goes live at: `https://YOUR-USERNAME.github.io/bratati-portfolio/`
+5. Your site goes live at: `https://bratatimukherjee.github.io/`
 
 (Alternative: ask for the existing repo to be **transferred** to your GitHub account —
 then you only accept the transfer email and re-enable Pages. No uploading needed.)
@@ -51,8 +51,8 @@ then you only accept the transfer email and re-enable Pages. No uploading needed
 Then rebuild:
 
 ```bash
-npm run build                      # for GitHub Pages (Option B)
-PORTFOLIO_BASE=/ npm run build     # for Netlify/root-domain hosting (Option A)
+
+npm run build                      # root-URL build (default)
 ```
 
 and redeploy using the same steps as above.
